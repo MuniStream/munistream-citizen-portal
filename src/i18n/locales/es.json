@@ -688,6 +688,7 @@
     "avance": "Avance del plazo legal",
     "transcurridos": "{{n}} de {{total}} días {{tipo}} transcurridos",
     "explicacion": "El plazo legal corre desde el {{fecha}}, cuando su solicitud entró a revisión.",
+    "explicacionFolio": "El plazo legal corre desde el {{fecha}}, cuando se emitió el folio de su solicitud.",
     "explicacionPausa": "El plazo se detuvo porque la persona revisora le pidió correcciones; se reanuda cuando las envíe.",
     "titulo": "Plazo de respuesta"
   },

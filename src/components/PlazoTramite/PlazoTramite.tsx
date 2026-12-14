@@ -90,7 +90,7 @@ export const PlazoTramite: React.FC<Props> = ({ plazo, variant = 'compact' }) =>
       </Typography>
       {variant === 'full' && (
         <Typography variant="body2" color="text.secondary" sx={{ mt: 1 }}>
-          {plazo.pausado ? t('plazo.explicacionPausa') : t('plazo.explicacion', { fecha: fecha(plazo.fecha_presentacion) })}
+          {plazo.pausado ? t('plazo.explicacionPausa') : t(plazo.desde_folio ? 'plazo.explicacionFolio' : 'plazo.explicacion', { fecha: fecha(plazo.fecha_presentacion) })}
         </Typography>
       )}
     </Box>

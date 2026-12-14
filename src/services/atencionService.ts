@@ -5,6 +5,8 @@ export interface PlazoCiudadano {
   en_captura: boolean;
   sin_plazo?: boolean;
   fecha_presentacion?: string;
+  /** The legal term runs from the issue of the tracking folio. */
+  desde_folio?: boolean;
   fecha_compromiso?: string;
   plazo_dias?: number;
   plazo_habiles?: boolean;

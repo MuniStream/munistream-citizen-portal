@@ -688,6 +688,7 @@
     "avance": "Legal term progress",
     "transcurridos": "{{n}} of {{total}} {{tipo}} days elapsed",
     "explicacion": "The legal term runs from {{fecha}}, when your request entered review.",
+    "explicacionFolio": "The legal term runs from {{fecha}}, when the tracking folio of your request was issued.",
     "explicacionPausa": "The term is paused because the reviewer asked you for corrections; it resumes when you send them.",
     "titulo": "Response term"
   },
